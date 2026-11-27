@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Software Developer | Back-End | PHP • Laravel • Python</strong>
+  <strong>Software Developer | Back-End | PHP • Java • Laravel • Python</strong>
 </p>
 
 <p align="center">
