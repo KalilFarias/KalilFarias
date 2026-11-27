@@ -1,30 +1,140 @@
-<h1>### Olá eu sou Kalil Farias 👋<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"> </h1> 
+# Olá! Eu sou Kalil Farias 👋
 
-Sou um desenvolvedor full-stack com formação em Engenharia da Computação pela Universidade Mário Pontes Jucá (UMJ). Durante minha formação, adquiri uma base sólida em tecnologias de desenvolvimento web e boas práticas de programação, com foco em PHP, HTML5, CSS, JavaScript, Docker e outras ferramentas essenciais.
-Minha experiência profissional inclui:
-<p>•Freelancer: Desenvolvimento de sistemas personalizados para empreendedores e pequenos negócios. Implantei soluções sob medida que melhoraram processos internos e a presença digital dos clientes, incluindo integração com APIs, automação de rotinas e aplicações responsivas com SEO otimizado.</p>
-<p>•Desenvolvedor Web na Polícia Científica de Alagoas (POLCAL):
-Desenvolvimento de sistemas internos utilizando PHP e o framework Laravel, aprimorando a gestão de informações sensíveis e otimizando tarefas administrativas.
-Criação de soluções com MySQL para armazenamento e manipulação eficiente de dados sensíveis, garantindo integridade e confiabilidade.
-Uso de Git para controle de versão e colaboração em equipe, assegurando rastreabilidade e organização durante o desenvolvimento.
-Implementação de boas práticas em segurança da informação, incluindo melhorias na autenticação e controle de acesso nos sistemas desenvolvidos.
-Participação em treinamentos especializados na Stack utilizada, como PHP, Laravel e MySQL, com foco em segurança e eficiência no desenvolvimento de aplicações. Ademais, sou proativo na busca por inovações tecnológicas e possuo experiência com automação de processos, desenvolvimento de interfaces intuitivas e manutenção de sistemas legados, sempre priorizando entregas ágeis e de alta qualidade.</p>
+<p align="center">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">
+</p>
 
-Com uma combinação de habilidades técnicas avançadas e experiência prática em ambientes dinâmicos e desafiadores, estou preparado para contribuir significativamente para projetos de desenvolvimento web e soluções tecnológicas inovadoras.
-<!-- <p align = left> Languages: </p> -->
+<p align="center">
+  <strong>Software Developer | Back-End | PHP • Laravel • Python</strong>
+</p>
 
-<p><img align="center" alt="PHP" height="40" width="40" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/php.svg">
-<img align="center" alt="Javascript" height="40" width="40" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/javascript.svg">
-  <img align="center" alt="Javascript" height="40" width="40" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/java.svg">
-<img align="center" alt="Git" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg">
-<img align="center" alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> 
-<img align="center" alt="CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</p> 
+<p align="center">
+  Desenvolvedor de software com foco em desenvolvimento Back-End, aplicações web e automação de processos.
+</p>
 
-![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=KalilFarias&layout=compact&showicons=true&theme=transparent)
+---
 
-<a href="https://instagram.com/kalilfariass" target="blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href = "mailto:kalilsandes42@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="blank"></a>
-<a href="https://www.linkedin.com/in/kalil-farias-a26805264/?originalSubdomain=br" target="blank"><img src="https://raw.githubusercontent.com/linnovate/root-me/master/src/images/icons/linkedin.ico" data-canonical-src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" style="max-width: 100%;"></a>
+## 👨‍💻 Sobre mim
 
+Sou desenvolvedor de software, com formação em Engenharia da Computação pela Universidade Mário Pontes Jucá (UMJ) e experiência no desenvolvimento de aplicações web, sistemas personalizados e soluções para otimização de processos.
 
+Minha experiência envolve principalmente **PHP, Laravel, bancos de dados relacionais e APIs**, além de tecnologias e ferramentas utilizadas no desenvolvimento, integração, documentação e manutenção de aplicações.
+
+Ao longo da minha trajetória, atuei como freelancer e desenvolvedor web na Polícia Científica de Alagoas (POLCAL), participando do desenvolvimento de sistemas internos, integração de serviços, manipulação de dados e melhorias relacionadas à segurança da informação.
+
+Também venho ampliando meus conhecimentos em **Python, automação de processos, Linux, infraestrutura e práticas de desenvolvimento ágil**, buscando construir soluções eficientes, organizadas e escaláveis.
+
+## 💼 Experiência profissional
+
+**Desenvolvedor Web — Polícia Científica de Alagoas (POLCAL)**
+
+- Desenvolvimento e manutenção de sistemas internos utilizando PHP e Laravel.
+- Implementação de funcionalidades para otimizar processos administrativos e a gestão de informações.
+- Utilização de bancos de dados relacionais para armazenamento, consulta e manipulação de dados.
+- Controle de versão e colaboração por meio do Git.
+- Aplicação de boas práticas de segurança, incluindo melhorias em autenticação e controle de acesso.
+- Participação em treinamentos e atividades voltadas à evolução técnica da equipe e das aplicações.
+
+**Desenvolvedor Freelancer**
+
+- Desenvolvimento de sistemas personalizados para empreendedores e pequenos negócios.
+- Criação de aplicações web responsivas.
+- Integração com APIs e serviços externos.
+- Automação de rotinas e processos.
+- Desenvolvimento de soluções voltadas à melhoria de processos internos e presença digital.
+
+## 🚀 Projeto em destaque
+
+**Sistema de Gerenciamento de Almoxarifado**
+
+Projeto desenvolvido com Laravel e MySQL, voltado ao controle de materiais, movimentações de estoque e gerenciamento de requisições.
+
+Entre as funcionalidades trabalhadas estão:
+
+- Cadastro e gerenciamento de materiais.
+- Registro de entradas e saídas.
+- Controle de estoque.
+- Gerenciamento de requisições por setor.
+- Relatórios de consumo por período, setor e material.
+
+## 🛠️ Tecnologias e ferramentas
+
+**Linguagens e desenvolvimento Web**
+- PHP
+- JavaScript
+- TypeScript
+- Python
+- Angular
+- AngularJS
+- HTML5
+- CSS3
+
+**Frameworks e Back-End**
+- Laravel
+- Angular
+- APIs RESTful
+- SOAP
+- Swagger / OpenAPI
+
+**Bancos de dados**
+- MySQL
+- PostgreSQL
+- SQL Server
+- SQL
+
+**DevOps, infraestrutura e versionamento**
+- Docker
+- Kubernetes
+- Jenkins
+- Git
+- GitHub
+- Linux / Ubuntu
+- SSH
+
+**IDEs e ferramentas de desenvolvimento**
+- PhpStorm
+- IntelliJ IDEA
+- Eclipse
+- Visual Studio Code
+- Postman
+- Insomnia
+
+**Gestão e metodologias**
+- Jira
+- Slack
+- Scrum
+- Metodologias ágeis
+
+**Outros conhecimentos**
+- Automação de processos
+- Controle de versão
+- Segurança da informação
+- Autenticação e controle de acesso
+- Desenvolvimento e manutenção de sistemas
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=KalilFarias&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KalilFarias&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+## 📫 Entre em contato
+
+<p align="left">
+  <a href="mailto:kalilsandes42@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://www.linkedin.com/in/kalil-farias-a26805264/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://instagram.com/kalilfariass">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Sempre aprendendo, desenvolvendo e buscando novos desafios na tecnologia.</i>
+</p>
